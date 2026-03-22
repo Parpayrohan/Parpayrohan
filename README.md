@@ -1,6 +1,6 @@
 # 💫 About Me:
 Computer Science & Engineering (AI) undergraduate at AKTU with a strong foundation in Data Structures and Algorithms and 100+ LeetCode problems solved, especially in Trees and Graphs. Experienced in building algorithm-driven applications, real-time image processing systems using Python and OpenCV, and interactive web experiences using JavaScript, WebGL, and animation tools. Passionate about creating performant, visually engaging products that combine solid computer science fundamentals with modern web technologies.
-
+Do check my portfolio - ** https://rohan-portfolio1.netlify.app/ **
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rohan-parpay/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohanparpay17@gmail.com) 
